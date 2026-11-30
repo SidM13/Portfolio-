@@ -1,0 +1,22 @@
+# dependencies & build
+node_modules/
+dist/
+dist-review/
+*.tsbuildinfo
+.vite/
+
+# PRIVATE — never commit or deploy (original resumes, unapproved photos, notes)
+private/
+
+# OS / editor
+.DS_Store
+*.log
+.env
+.env.*
+
+# Local Lighthouse HTML reports (summarised in docs/QA_REPORT.md)
+qa/lighthouse/
+
+# Internal review documents — kept local by decision (2026-11-30), never public
+CONTENT_REVIEW.md
+docs/
