@@ -40,8 +40,8 @@ export interface EducationItem {
 
 export interface ContinuingCourse {
   title: string;
-  /** Year per the resume; month-level dates are unverified. */
-  year?: string;
+  /** Delivery format, as confirmed by Siddharth (2026-12-07). Omitted when not stated. */
+  delivery?: "On campus" | "Online";
   review?: ReviewRef[];
 }
 
@@ -52,9 +52,8 @@ export interface ContinuingItem {
   /** Plain-language type — always explicitly non-degree. */
   type: string;
   period: string;
-  location: string;
+  location?: string;
   courses: ContinuingCourse[];
-  context?: string;
   review?: ReviewRef[];
 }
 

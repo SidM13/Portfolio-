@@ -31,6 +31,8 @@
   --teal: #0b6e68;
   --navy: #0e1729;
   --tile: #ffffff;
+  --cardinal: #8c1515;   /* Stanford red: on-campus accent */
+  --slate: #5b6b85;      /* muted slate blue: online / secondary */
   --grain-opacity: 0.05;
 }
 .dark {
@@ -46,6 +48,8 @@
   --gold-ink: #dcbb78;
   --teal: #3ccfc4;
   --tile: #ffffff;
+  --cardinal: #e0868a;
+  --slate: #9fb0cc;
   --grain-opacity: 0.07;
 }
 
@@ -63,6 +67,8 @@
   --color-teal: var(--teal);
   --color-navy: var(--navy);
   --color-tile: var(--tile);
+  --color-cardinal: var(--cardinal);
+  --color-slate: var(--slate);
 
   --font-display: "DM Serif Display", "Iowan Old Style", Georgia, serif;
   --font-sans: "Fira Sans", ui-sans-serif, system-ui, sans-serif;

@@ -9,28 +9,22 @@ export const education: EducationItem[] = [
 
 /**
  * Continuing education & professional development — NON-DEGREE.
- * Course titles from the Phase 3 brief (matching Resume/CV); years from the Resume.
- * Month-level dates and completion status are unverified (CR-05/06/07/30).
+ * Institution names, course titles, dates, program types and delivery labels
+ * exactly as supplied by Siddharth (Education redesign brief, 2026-12-07).
  */
 export const continuing: ContinuingItem[] = [
-  { id: "stanford", orgId: "stanford", institution: "Stanford University", type: "Online courses · Continuing studies", period: "2022 – 2026", location: "Online", review: ["CR-05", "CR-20"],
+  { id: "stanford", orgId: "stanford", institution: "Stanford University", type: "Online & on-campus", period: "2022–2026", review: ["CR-05"],
     courses: [
-      { title: "Digital Media & Social Networks", year: "2022" },
-      { title: "Harnessing AI", year: "2025" },
-      { title: "Building Better Business Models", year: "2025" },
-      { title: "Go-to-Market Business Strategy", year: "2025" },
-      { title: "Leading the Future of Finance", year: "2026" },
-      { title: "Introduction to Python Programming", year: "2026" },
-      { title: "Rapid AI Prototyping", year: "2026", review: ["CR-30"] },
+      { title: "Digital Media & Social Networks", delivery: "On campus" },
+      { title: "Harnessing AI", delivery: "On campus" },
+      { title: "Building Better Business Models", delivery: "On campus" },
+      { title: "Go-to-Market Business Strategy", delivery: "On campus" },
+      { title: "Leading the Future of Finance", delivery: "Online" },
+      { title: "Introduction to Python Programming", delivery: "Online" },
+      { title: "Rapid AI Prototyping", delivery: "Online", review: ["CR-30"] },
     ] },
-  { id: "berkeley", orgId: "berkeley", institution: "University of California, Berkeley", type: "Summer program", period: "2019", location: "Berkeley, USA", context: "Taken during undergraduate studies.", review: ["CR-07"],
-    courses: [
-      { title: "Marketing", year: "2019" },
-      { title: "Leadership", year: "2019" },
-      { title: "Project Management", year: "2019" },
-    ] },
-  { id: "sjsu", orgId: "sjsu", institution: "San Jose State University", type: "Non-degree program", period: "2020", location: "San Jose, USA", context: "Taken during undergraduate studies.", review: ["CR-06"],
-    courses: [
-      { title: "Operations & Supply Chain", year: "2020" },
-    ] },
+  { id: "berkeley", orgId: "berkeley", institution: "University of California, Berkeley", type: "Summer Program", period: "2019", location: "Berkeley, USA", review: ["CR-07"],
+    courses: [{ title: "Marketing" }, { title: "Leadership" }, { title: "Project Management" }] },
+  { id: "sjsu", orgId: "sjsu", institution: "San Jose State University", type: "Winter Program", period: "2020", location: "San Jose, USA",
+    courses: [{ title: "Operations & Supply Chain" }] },
 ];
