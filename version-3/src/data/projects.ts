@@ -87,7 +87,6 @@ export const projects: ProjectItem[] = [
       { label: "Website (GitHub version)", href: "https://sidm13.github.io/FixLoop/", kind: "site", availability: "live" },
       { label: "Website (Lovable)", href: "https://fixloop-repair-first.lovable.app/", kind: "demo", availability: "unavailable", note: "Returned “Project not found” on Nov 30 2026." },
       { label: "Analytics dashboard", href: "https://prodash-analytics-702584781979.us-east1.run.app/", kind: "demo", availability: "unavailable", note: "Server returned HTTP 503 on repeated checks, Nov 30 2026." },
-      { label: "GitHub repository", href: "https://github.com/SidM13/FixLoop", kind: "repo", availability: "live" },
     ],
     video: {
       title: "FixLoop – Platform Video Walkthrough",
