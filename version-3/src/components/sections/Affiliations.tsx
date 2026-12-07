@@ -9,7 +9,7 @@ const universities = [
   { id: "northcap", target: "edu-ncu-bba", what: "BBA" },
   { id: "stanford", target: "cont-stanford", what: "continuing studies" },
   { id: "berkeley", target: "cont-berkeley", what: "summer program" },
-  { id: "sjsu", target: "cont-sjsu", what: "non-degree program" },
+  { id: "sjsu", target: "cont-sjsu", what: "winter program" },
 ];
 const employers = [
   { id: "nex3", target: "role-nex3", what: "AI Marketing and Sales Intern" },

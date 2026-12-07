@@ -250,3 +250,9 @@ Navigation updated: Experience · Education · Projects · Research · Publicati
 - Added article 8 "Our AI Agent Wrote Its Own Cold Emails" (2026-12-02, verified from the author's Medium RSS feed); counts updated 7 → 8; JSON-LD updated; check-seo accepts full Medium URLs.
 - FixLoop video walkthrough live (YouTube _sJ1co7qfWs, youtube-nocookie embed, no autoplay, "Watch on YouTube" link) on homepage + detail page.
 - QA (CDP, 1440/820/375): no horizontal overflow, no broken images, 16:9 player, all new links target=_blank.
+
+## 2026-12-07 — Continuing Education redesign
+- §04 rebuilt as one compact tabbed panel (institution tabs left with cardinal accent bar; logo, name, meta, "Selected Coursework" right).
+- Content exactly as supplied by Siddharth: Stanford "2022–2026 · Online & on-campus" with per-course On campus / Online labels; Berkeley "2019 · Summer Program · Berkeley, USA"; SJSU "2020 · Winter Program · San Jose, USA". This resolves CR-06 (SJSU type) and CR-20 (Stanford format); CR-05, CR-07, CR-30 flags kept.
+- New tokens --cardinal / --slate (light + dark). Deep links #cont-<id> select the tab. Keyboard: arrow keys / Home / End.
+- "View course details" opens the public Academic CV PDF.
