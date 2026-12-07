@@ -240,3 +240,13 @@ Navigation updated: Experience · Education · Projects · Research · Publicati
 - **Base path:** every `/Portfolio-V2/` path and URL was switched to `/Portfolio-V3/` (Vite base, canonical/OG/JSON-LD URLs, sitemap, robots, 404 redirect, deploy workflow).
 - **Live:** https://sidm13.github.io/Portfolio-V3/
 - **Earlier versions unchanged:** Portfolio-V2 (https://sidm13.github.io/Portfolio-V2/) and V1 (https://sidm13.github.io/) are untouched. Entries above this one describe V2's history.
+
+## 2026-12-07 — Content update (V3)
+- NorthCap logo replaced with the official vector file from ncuindia.edu (CR-17 resolved).
+- Berkeley and SJSU continuing-education cards now use the Stanford layout (course list + year); course titles unchanged, from R/CV.
+- Removed Project Pilot and Chargeman Energy (data, screenshots, manifest entries).
+- FixLoop: removed the mobile-app prototype link and its Expo launch-page screenshot; added an optional `video` walkthrough box (`VideoWalkthrough`), rendered only when `video` is set in projects.ts.
+- Nex3 project link → https://nex3.xyz/ (GitHub Pages, HTTP 200, checked 2026-12-07).
+- Added article 8 "Our AI Agent Wrote Its Own Cold Emails" (2026-12-02, verified from the author's Medium RSS feed); counts updated 7 → 8; JSON-LD updated; check-seo accepts full Medium URLs.
+- FixLoop video walkthrough live (YouTube _sJ1co7qfWs, youtube-nocookie embed, no autoplay, "Watch on YouTube" link) on homepage + detail page.
+- QA (CDP, 1440/820/375): no horizontal overflow, no broken images, 16:9 player, all new links target=_blank.

@@ -6,9 +6,6 @@ import fixloopThree from "@/assets/screenshots/projects/fixloop-three-prototypes
 import fixloopWebShowcase from "@/assets/screenshots/projects/fixloop-website-showcase.webp";
 import fixloopDashboard from "@/assets/screenshots/projects/fixloop-analytics-dashboard.webp";
 import fixloopMobileApp from "@/assets/screenshots/projects/fixloop-mobile-app.webp";
-import fixloopLaunch from "@/assets/screenshots/projects/fixloop-mobile-launch-page.webp";
-import projectPilot from "@/assets/screenshots/projects/projectpilot.webp";
-import projectPilotCC from "@/assets/screenshots/projects/projectpilot-command-center.webp";
 import techsoftSlide from "@/assets/screenshots/projects/techsoft-problem-diagnosis.webp";
 import nex3Web from "@/assets/screenshots/projects/nex3-website.webp";
 
@@ -20,11 +17,9 @@ import nex3Web from "@/assets/screenshots/projects/nex3-website.webp";
  * - FixLoop: MRKT 620 pitch deck (NYIT, Jun 2026); Stanford Continuing Studies
  *   "Building AI Products Through Rapid Prototyping" showcase deck presented by
  *   Siddharth (Nov 30 2026); live GitHub Pages site; repo commits (all SidM13).
- * - Project Pilot: repo README + commits (all Siddharth); live static demo.
  * - Techsoft: QANT 630 report (Siddharth authored §1–2), team deck slide 3
  *   (presented by Siddharth), case data workbook (figures recomputed below).
  * - Nex3: Resume/CV; migrated site on SidM13 GitHub Pages.
- * - Chargeman: repo commits (all SidM13) + roadmap; production domain.
  * Prototype numbers (dashboard KPIs, projections) are sample/simulated data
  * and are never presented as results.
  *
@@ -84,16 +79,19 @@ export const projects: ProjectItem[] = [
       { src: fixloopMobileApp, alt: "Slide showing three FixLoop mobile app screens: scan your item, repair options and booking confirmed", caption: "Mobile app prototype · sample data", source: "Stanford showcase deck" },
       { src: fixloopDashboard, alt: "Slide showing the FixLoop analytics dashboard prototype with simulated repair, provider and CO₂ metrics", caption: "Analytics dashboard prototype · simulated data", source: "Stanford showcase deck" },
       { src: fixloopMobileShowcase, alt: "FixLoop mobile app showcase slide: scan and diagnose, compare and choose, book and track", caption: "Mobile app flow · sample data", source: "FixLoop Stanford Showcase PDF, Dec 2026" },
-      { src: fixloopLaunch, alt: "FixLoop mobile prototype launch page offering Expo Go download and a QR code", caption: "Mobile prototype launch page (Expo)", source: "Captured from the live Replit URL, Nov 30 2026" },
       { src: fixloopTitle, alt: "Title slide: FixLoop, Repair Before Recycle — Stanford Continuing Studies, Building AI Products Through Rapid Prototyping, presented by Siddharth Manchanda", caption: "Stanford Continuing Studies showcase", source: "Stanford showcase deck, Nov 30 2026" },
     ],
     links: [
       { label: "Website (GitHub version)", href: "https://sidm13.github.io/FixLoop/", kind: "site", availability: "live" },
-      { label: "Mobile app prototype", href: "https://pasted-assets--sidm13.replit.app/", kind: "demo", availability: "limited", note: "Opens an Expo launch page — the app runs in Expo Go via QR code." },
       { label: "Website (Lovable)", href: "https://fixloop-repair-first.lovable.app/", kind: "demo", availability: "unavailable", note: "Returned “Project not found” on Nov 30 2026." },
       { label: "Analytics dashboard", href: "https://prodash-analytics-702584781979.us-east1.run.app/", kind: "demo", availability: "unavailable", note: "Server returned HTTP 503 on repeated checks, Nov 30 2026." },
       { label: "GitHub repository", href: "https://github.com/SidM13/FixLoop", kind: "repo", availability: "live" },
     ],
+    video: {
+      title: "FixLoop – Platform Video Walkthrough",
+      description: "Explore FixLoop, an innovative repair-before-recycle platform designed to promote sustainability and the circular economy. This video demonstrates the platform's functionality, user experience, and approach to making product repair more accessible and convenient.",
+      src: "https://www.youtube.com/watch?v=_sJ1co7qfWs",
+    },
     linksChecked: CHECKED,
     extra: {
       sustainability:
@@ -131,57 +129,6 @@ export const projects: ProjectItem[] = [
         "FixLoop was developed into three working prototypes for Stanford Continuing Studies’ “Building AI Products Through Rapid Prototyping” and presented by Siddharth as an AI prototype showcase on November 30, 2026. The concept originated in NYIT’s MRKT 620 Marketing Strategy & Branding (June 2026).",
     },
     review: ["CR-27", "CR-35"],
-  },
-
-  // ───────────────────────────── PROJECT PILOT ─────────────────────────────
-  {
-    slug: "project-pilot",
-    name: "Project Pilot",
-    tagline: "AI-assisted project tracking & decision support",
-    type: "Personal prototype",
-    categories: ["Project Management", "AI Innovation", "Business Analytics"],
-    status: "Working prototype · public demo with fictional data",
-    period: "2026",
-    featured: true,
-    summary:
-      "A digital project management prototype that turns tasks, hours, capacity and spend into clear answers — what is at risk, what it will cost, and what to do next — for project managers running Waterfall and Agile projects.",
-    problem:
-      "Project managers juggle schedules, budgets and team capacity across separate tools, making it hard to see early which deadlines, budgets or people are at risk.",
-    solution:
-      "One workspace combining planning, tracking, budget and team views with a command center and an AI copilot that separates confirmed facts, forecasts and assumptions.",
-    objectives: [
-      "Surface schedule, budget and workload risk early.",
-      "Support both Waterfall and Agile delivery in one tool.",
-      "Make every number traceable to its calculation.",
-    ],
-    methodology: [
-      "Defined the product from a project manager’s perspective (Waterfall and Agile workflows).",
-      "Built a calculation engine with documented formulas and automated tests.",
-      "Published a static demo with fictional, internally consistent data stored only in the visitor’s browser.",
-    ],
-    contribution: [
-      "Designed and built the prototype end to end (all repository commits are Siddharth’s).",
-      "Defined the planning, tracking, budget and team features and the AI copilot behaviour.",
-    ],
-    tools: ["Next.js", "TypeScript", "Supabase (database mode)", "Gemini (AI explanations)", "GitHub Pages", "Automated tests"],
-    outcomes: [
-      "Waterfall: phases, milestones, dependencies, Gantt chart with baseline and forecast overrun, critical path.",
-      "Agile: backlog, sprints, story points, sprint board, velocity and over-commitment warnings, releases.",
-      "Budget: planned, actual, remaining and projected completion cost.",
-      "Team: roles, hourly cost, capacity, workload and scheduling conflicts.",
-      "AI copilot answers deadline, budget, priority and workload questions (in the static demo, answers come from the engine; live AI is off).",
-    ],
-    screenshots: [
-      { src: projectPilotCC, alt: "Project Pilot command center showing portfolio status, risks and upcoming deadlines", caption: "Command center (live demo)", source: "Captured from sidm13.github.io/Project-Pilot/command-center, Nov 30 2026" },
-      { src: projectPilot, alt: "Project Pilot landing screen: “Know what is at risk. Decide what to do next.”", caption: "Demo workspace entry", source: "Captured Nov 30 2026" },
-    ],
-    links: [
-      { label: "Open command center", href: "https://sidm13.github.io/Project-Pilot/command-center/", kind: "demo", availability: "live" },
-      { label: "Demo home", href: "https://sidm13.github.io/Project-Pilot/", kind: "site", availability: "live" },
-      { label: "GitHub repository", href: "https://github.com/SidM13/Project-Pilot", kind: "repo", availability: "live" },
-    ],
-    linksChecked: CHECKED,
-    review: ["CR-28"],
   },
 
   // ───────────────────────────── TECHSOFT ─────────────────────────────
@@ -293,51 +240,11 @@ export const projects: ProjectItem[] = [
       { src: nex3Web, alt: "Nex3 website hero: “Your Next 3 Decisions in the AI & Web3 Economy.”", caption: "Migrated company website", source: "Captured Nov 30 2026" },
     ],
     links: [
-      { label: "View migrated website", href: "https://sidm13.github.io/Nex-3-consulting-/", kind: "site", availability: "live" },
+      { label: "View migrated website", href: "https://nex3.xyz/", kind: "site", availability: "live" },
     ],
-    linksChecked: CHECKED,
+    linksChecked: "2026-12-07",
     confidentiality: "No client names, internal data or proprietary documents are disclosed.",
     review: ["CR-04"],
-  },
-
-  // ───────────────────────────── CHARGEMAN ─────────────────────────────
-  {
-    slug: "chargeman",
-    name: "Chargeman Energy",
-    tagline: "Corporate website & digital presence",
-    type: "Website project",
-    categories: ["Digital Transformation"],
-    status: "Live on the company’s domain",
-    period: "Jul – Oct 2026",
-    summary:
-      "Corporate website for an energy advisory and engineering firm, presenting its services, expertise and projects — built and iterated with AI-assisted web tooling and deployed from GitHub to the company’s own domain.",
-    problem: "The firm needed a professional online presence for its energy advisory, oil & gas and renewable-energy services.",
-    solution: "A responsive corporate website with service, expertise and project pages, refined through rounds of requested content and design updates.",
-    objectives: [
-      "Establish a credible digital presence for the firm.",
-      "Present services, expertise and projects clearly.",
-      "Keep the site easy to update as the business evolves.",
-    ],
-    methodology: [
-      "Built the site with AI-assisted web tooling (Lovable) on a React/TypeScript stack.",
-      "Managed requested changes through a tracked update checklist, verifying each change in the browser.",
-      "Deployed from a GitHub repository to the company’s custom domain.",
-    ],
-    contribution: [
-      "Website development and design contribution (all repository commits are Siddharth’s).",
-      "Implemented and verified content, layout and branding updates requested by the firm.",
-      "Set up deployment to the company domain.",
-    ],
-    tools: ["Lovable", "React", "TypeScript", "GitHub", "GitHub Pages"],
-    outcomes: ["The corporate website is live at chargemanenergy.com."],
-    screenshots: [],
-    links: [
-      { label: "Visit chargemanenergy.com", href: "https://www.chargemanenergy.com/", kind: "site", availability: "live" },
-      { label: "Lovable version", href: "https://chargeman-energy-crafted.lovable.app/", kind: "demo", availability: "unavailable", note: "Returned “Project not found” on Nov 30 2026." },
-    ],
-    linksChecked: CHECKED,
-    confidentiality: "No screenshots are shown because the live site features personal photographs. Personal details from the project files are not disclosed.",
-    review: ["CR-26", "CR-37"],
   },
 
   // ───────────────────────────── SIDEREAL (review only) ─────────────────────────────

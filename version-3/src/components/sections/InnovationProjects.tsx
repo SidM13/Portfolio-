@@ -8,6 +8,7 @@ import { OrganizationLogo } from "@/components/OrganizationLogo";
 import { ReviewFlag, REVIEW_MODE } from "@/components/ReviewFlag";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { ProjectLinks } from "@/components/projects/ProjectLinks";
+import { VideoWalkthrough } from "@/components/projects/VideoWalkthrough";
 import { visibleProjects } from "@/data/projects";
 import { PROJECT_CATEGORIES, type ProjectCategory } from "@/types/content";
 import { projectHref } from "@/utils/router";
@@ -58,6 +59,11 @@ function Flagship() {
             </ul>
           </div>
         </div>
+        {p.video && (
+          <div className="relative border-t border-white/10 bg-navy p-6 sm:p-10">
+            <VideoWalkthrough video={p.video} id="flagship-video-title" onDark />
+          </div>
+        )}
       </article>
     </Reveal>
   );

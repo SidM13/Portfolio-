@@ -4,7 +4,7 @@ let ok = true;
 const fail = (m) => { console.error("✗ " + m); ok = false; };
 const html = readFileSync("index.html", "utf8");
 const pubs = readFileSync("src/data/publications.ts", "utf8");
-const pubUrls = [...pubs.matchAll(/url: "(https:\/\/medium\.com\/p\/[a-z0-9]+)"/g)].map((m) => m[1]);
+const pubUrls = [...pubs.matchAll(/url: "(https:\/\/medium\.com\/[^"]+)"/g)].map((m) => m[1]);
 const pubDates = [...pubs.matchAll(/date: "(\d{4}-\d{2}-\d{2})"/g)].map((m) => m[1]);
 const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 const articles = ld["@graph"].filter((n) => n["@type"] === "Article");

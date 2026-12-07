@@ -86,7 +86,7 @@ export function PublicationLibrary() {
   return (
     <SectionShell id="publications" labelledBy="publications-title">
       <SectionHeader index="07" eyebrow="Publications & Thought Leadership" id="publications-title" title={<>Writing on <em className="text-gold-ink">practical AI.</em></>}>
-        Seven co-authored industry articles and thought-leadership pieces, written with Prof. Mostafa Purmehdi (NYIT) and published on Medium in 2026.{" "}
+        Eight co-authored industry articles and thought-leadership pieces, written with Prof. Mostafa Purmehdi (NYIT) and published on Medium in 2026.{" "}
         <strong className="font-medium text-ink">These are not peer-reviewed academic journal papers.</strong>
       </SectionHeader>
 

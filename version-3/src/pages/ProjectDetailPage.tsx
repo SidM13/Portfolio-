@@ -6,6 +6,7 @@ import { OrganizationLogo } from "@/components/OrganizationLogo";
 import { ReviewFlag, REVIEW_MODE } from "@/components/ReviewFlag";
 import { Gallery } from "@/components/projects/Gallery";
 import { ProjectLinks } from "@/components/projects/ProjectLinks";
+import { VideoWalkthrough } from "@/components/projects/VideoWalkthrough";
 import { visibleProjects } from "@/data/projects";
 import type { ProjectItem } from "@/types/content";
 import { projectHref } from "@/utils/router";
@@ -114,6 +115,7 @@ export function ProjectDetailPage({ slug }: { slug: string }) {
 
       <Container className="py-14">
         {p.screenshots.length > 0 && <div className="mb-14"><Gallery shots={p.screenshots} label={p.name} /></div>}
+        {p.video && <div className="card mb-14 p-6 sm:p-9"><VideoWalkthrough video={p.video} id="project-video-title" /></div>}
 
         <div className="grid grid-cols-1 gap-x-12 gap-y-10 lg:grid-cols-2">
           <Block title="Problem statement"><p className="leading-relaxed text-ink-soft">{p.problem}</p></Block>

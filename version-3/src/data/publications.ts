@@ -3,7 +3,7 @@ import type { PublicationItem } from "@/types/content";
 /**
  * Co-authored industry articles / thought leadership on Medium (NOT peer-reviewed).
  * Titles & dates: Phase 3 brief (S), matching the Academic CV. Sentence-case titles
- * and 2026a–g suffixes: Medium_Articles_APA7_References.pdf.
+ * and 2026a–h suffixes: Medium_Articles_APA7_References.pdf.
  * Descriptions: derived only from each title and the scope stated in Siddharth's
  * research statement ("AI deployment costs, chatbot implementation strategies, and
  * setup of multi-agent workflows"). Replace with article subtitles once verified (CR-11).
@@ -11,6 +11,9 @@ import type { PublicationItem } from "@/types/content";
 const AUTHORS = "Purmehdi, M., & Manchanda, S.";
 
 export const publications: PublicationItem[] = [
+  // p8: date verified from the author's Medium RSS feed (pubDate Wed, 02 Dec 2026 20:02 GMT); byline "Mostafa Purmehdi and Siddharth Manchanda, Nex3 Inc."; description supplied by Siddharth (2026-12-07).
+  { id: "p8", apaSuffix: "h", title: "Our AI Agent Wrote Its Own Cold Emails", apaTitle: "Our AI agent wrote its own cold emails", authors: AUTHORS, date: "2026-12-02", venue: "Medium", url: "https://medium.com/@Purmehdi/our-ai-agent-wrote-its-own-cold-emails-d03f88e09cd8", category: "AI agents & workflows",
+    description: "An exploration of how AI agents can automate and personalize cold email outreach, highlighting practical applications of artificial intelligence in sales and marketing automation." },
   { id: "p7", apaSuffix: "g", title: "One Person Organization Template Owner and AI", apaTitle: "One person organization template owner and AI", authors: AUTHORS, date: "2026-11-08", venue: "Medium", url: "https://medium.com/p/803d39f6885a", category: "AI agents & workflows",
     description: "On how AI can support a one-person organization run by its template owner." },
   { id: "p6", apaSuffix: "f", title: "What Is Local AI Actually Good At?", apaTitle: "What is local AI actually good at?", authors: AUTHORS, date: "2026-11-07", venue: "Medium", url: "https://medium.com/p/c0d5bc4d29f3", category: "AI deployment & cost",
