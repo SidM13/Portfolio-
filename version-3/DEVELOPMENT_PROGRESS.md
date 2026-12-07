@@ -256,3 +256,7 @@ Navigation updated: Experience · Education · Projects · Research · Publicati
 - Content exactly as supplied by Siddharth: Stanford "2022–2026 · Online & on-campus" with per-course On campus / Online labels; Berkeley "2019 · Summer Program · Berkeley, USA"; SJSU "2020 · Winter Program · San Jose, USA". This resolves CR-06 (SJSU type) and CR-20 (Stanford format); CR-05, CR-07, CR-30 flags kept.
 - New tokens --cardinal / --slate (light + dark). Deep links #cont-<id> select the tab. Keyboard: arrow keys / Home / End.
 - "View course details" opens the public Academic CV PDF.
+
+## 2026-12-07 — Larger education panel; self-hosted FixLoop video
+- Continuing Education panel extends past the content width on xl/2xl screens (≈1250px at 1440, ≈1390px at 1920) with larger logo, type and spacing.
+- FixLoop walkthrough now self-hosted: public/videos/fixloop-walkthrough.mp4 (Siddharth's FixLoop_Marketing_Video_v3_CalmMusic.mp4, H.264/AAC 1080p, 2:02, 23.2 MB, faststart, unaltered) with a WebP poster from its first frame. YouTube embed and "Watch on YouTube" link removed. Centered play button overlay (native controls stay usable); no autoplay.

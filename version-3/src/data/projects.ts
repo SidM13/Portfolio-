@@ -8,6 +8,8 @@ import fixloopDashboard from "@/assets/screenshots/projects/fixloop-analytics-da
 import fixloopMobileApp from "@/assets/screenshots/projects/fixloop-mobile-app.webp";
 import techsoftSlide from "@/assets/screenshots/projects/techsoft-problem-diagnosis.webp";
 import nex3Web from "@/assets/screenshots/projects/nex3-website.webp";
+import fixloopVideoPoster from "@/assets/screenshots/projects/fixloop-video-poster.webp";
+import { publicUrl } from "@/utils/publicUrl";
 
 /**
  * Innovation & Projects — single source of truth for the project index and
@@ -90,7 +92,9 @@ export const projects: ProjectItem[] = [
     video: {
       title: "FixLoop – Platform Video Walkthrough",
       description: "Explore FixLoop, an innovative repair-before-recycle platform designed to promote sustainability and the circular economy. This video demonstrates the platform's functionality, user experience, and approach to making product repair more accessible and convenient.",
-      src: "https://www.youtube.com/watch?v=_sJ1co7qfWs",
+      // Self-hosted (H.264/AAC, 1920×1080, 2:02, faststart) — supplied by Siddharth 2026-12-07.
+      src: publicUrl("videos/fixloop-walkthrough.mp4"),
+      poster: fixloopVideoPoster,
     },
     linksChecked: CHECKED,
     extra: {

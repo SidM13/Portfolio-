@@ -1,4 +1,5 @@
-import { ArrowUpRight, PlayCircle } from "lucide-react";
+import { useRef, useState } from "react";
+import { ArrowUpRight, Play, PlayCircle } from "lucide-react";
 import type { ProjectVideo } from "@/types/content";
 import { cn } from "@/utils/cn";
 
@@ -39,6 +40,8 @@ function providerName(src: string): string | null {
  */
 export function VideoWalkthrough({ video, id, className, onDark = false }: { video: ProjectVideo; id: string; className?: string; onDark?: boolean }) {
   const embed = embedUrl(video.src);
+  const ref = useRef<HTMLVideoElement>(null);
+  const [started, setStarted] = useState(false);
   const provider = embed ? providerName(video.src) : null;
   return (
     <section aria-labelledby={id} className={cn("grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center", className)}>
@@ -67,10 +70,22 @@ export function VideoWalkthrough({ video, id, className, onDark = false }: { vid
               className="absolute inset-0 h-full w-full border-0"
             />
           ) : (
-            <video controls playsInline preload="metadata" poster={video.poster} className="absolute inset-0 h-full w-full" aria-label={video.title}>
-              <source src={video.src} />
-              Your browser cannot play this video. <a href={video.src}>Download it instead.</a>
-            </video>
+            <>
+              <video ref={ref} controls playsInline preload="metadata" poster={video.poster} onPlay={() => setStarted(true)}
+                className="absolute inset-0 h-full w-full" aria-label={video.title}>
+                <source src={video.src} type="video/mp4" />
+                Your browser cannot play this video. <a href={video.src}>Download it instead.</a>
+              </video>
+              {!started && (
+                <button type="button" onClick={() => { setStarted(true); void ref.current?.play(); }}
+                  aria-label={`Play video: ${video.title}`}
+                  className="group absolute inset-x-0 top-0 bottom-12 grid place-items-center bg-navy/10 transition-colors hover:bg-navy/5 focus-visible:outline-none">
+                  <span className="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-navy shadow-xl ring-1 ring-black/10 transition-transform group-hover:scale-105 group-focus-visible:ring-4 group-focus-visible:ring-gold sm:h-20 sm:w-20">
+                    <Play className="ml-1 h-7 w-7 fill-current sm:h-8 sm:w-8" aria-hidden />
+                  </span>
+                </button>
+              )}
+            </>
           )}
         </div>
       </div>
