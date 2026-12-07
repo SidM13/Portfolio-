@@ -15,7 +15,7 @@ import type { AssetManifestEntry } from "@/types/content";
 // Universities
 import nyit from "@/assets/logos/universities/nyit.webp";
 import northeasternEdu from "@/assets/logos/universities/northeastern.webp";
-import northcap from "@/assets/logos/universities/northcap.webp";
+import northcap from "@/assets/logos/universities/northcap.svg";
 import stanford from "@/assets/logos/universities/stanford.webp";
 import berkeley from "@/assets/logos/universities/berkeley.svg";
 import sjsu from "@/assets/logos/universities/sjsu.webp";
@@ -39,7 +39,6 @@ import cspo from "@/assets/badges/certifications/cspo.webp";
 // Project screenshots (captured from live sites / showcase PDF)
 import shotFixloopWeb from "@/assets/screenshots/projects/fixloop-website.webp";
 import shotFixloopMobile from "@/assets/screenshots/projects/fixloop-mobile-prototype.webp";
-import shotProjectPilot from "@/assets/screenshots/projects/projectpilot.webp";
 import shotNex3 from "@/assets/screenshots/projects/nex3-website.webp";
 // Project logos
 import fixloopLogo from "@/assets/logos/projects/fixloop.webp";
@@ -49,8 +48,6 @@ import shotFlThree from "@/assets/screenshots/projects/fixloop-three-prototypes.
 import shotFlWebShow from "@/assets/screenshots/projects/fixloop-website-showcase.webp";
 import shotFlDash from "@/assets/screenshots/projects/fixloop-analytics-dashboard.webp";
 import shotFlApp from "@/assets/screenshots/projects/fixloop-mobile-app.webp";
-import shotFlLaunch from "@/assets/screenshots/projects/fixloop-mobile-launch-page.webp";
-import shotPPcc from "@/assets/screenshots/projects/projectpilot-command-center.webp";
 import shotTechsoft from "@/assets/screenshots/projects/techsoft-problem-diagnosis.webp";
 // Brand
 import monogram from "@/assets/brand/sm-monogram.webp";
@@ -61,7 +58,7 @@ export const assetManifest: AssetManifestEntry[] = [
   // ── Universities ────────────────────────────────────────────────
   { id: "nyit", organization: "New York Institute of Technology", category: "university", src: nyit, source: `${V1} public/assets/universities/nyit.png`, localPath: "src/assets/logos/universities/nyit.webp", verification: "verified", aspect: "square" },
   { id: "northeastern", organization: "Northeastern University", category: "university", src: northeasternEdu, source: `${V1} public/assets/universities/northeastern.png`, localPath: "src/assets/logos/universities/northeastern.webp", verification: "verified", aspect: "square" },
-  { id: "northcap", organization: "The NorthCap University", category: "university", src: northcap, source: `${V1} public/assets/universities/northcap.png`, localPath: "src/assets/logos/universities/northcap.webp", verification: "needs-review", aspect: "square", notes: "Authentic but very low resolution (192×192, visibly pixelated). Replace with an official high-resolution file before launch.", review: ["CR-17"] },
+  { id: "northcap", organization: "The NorthCap University", category: "university", src: northcap, source: "Official vector logo from the university website: https://ncuindia.edu/ncuupload/NCU-Logo.svg (downloaded 2026-12-07)", localPath: "src/assets/logos/universities/northcap.svg", verification: "verified", aspect: "square", notes: "Vector (viewBox 196×150), unaltered. Replaces the 192×192 V1 raster (CR-17 resolved)." },
   { id: "stanford", organization: "Stanford University", category: "university", src: stanford, source: `${V1} public/assets/universities/stanford.png`, localPath: "src/assets/logos/universities/stanford.webp", verification: "verified", aspect: "square" },
   { id: "berkeley", organization: "University of California, Berkeley", category: "university", src: berkeley, source: `${V1} public/assets/universities/berkeley.svg`, localPath: "src/assets/logos/universities/berkeley.svg", verification: "verified", aspect: "square", notes: "Vector; Berkeley Blue #002676 tile." },
   { id: "sjsu", organization: "San Jose State University", category: "university", src: sjsu, source: `${V1} public/assets/universities/sjsu.png`, localPath: "src/assets/logos/universities/sjsu.webp", verification: "verified", aspect: "wide" },
@@ -88,9 +85,7 @@ export const assetManifest: AssetManifestEntry[] = [
   // ── Project screenshots ─────────────────────────────────────────
   { id: "shot-fixloop-web", organization: "FixLoop — website", category: "project", src: shotFixloopWeb, source: "Headless capture of https://sidm13.github.io/FixLoop/ (2026-11-30), WebP 1440×900", localPath: "src/assets/screenshots/projects/fixloop-website.webp", verification: "verified", aspect: "wide" },
   { id: "shot-fixloop-mobile", organization: "FixLoop — mobile app prototype", category: "project", src: shotFixloopMobile, source: "Rendered from ~/Desktop/FixLoop Stanford Showcase.pdf (Dec 2026), WebP 1440×817", localPath: "src/assets/screenshots/projects/fixloop-mobile-prototype.webp", verification: "verified", aspect: "wide", notes: "Contains sample data (labelled on slide)." },
-  { id: "shot-projectpilot", organization: "Project Pilot — demo", category: "project", src: shotProjectPilot, source: "Headless capture of https://sidm13.github.io/Project-Pilot/ (2026-11-30)", localPath: "src/assets/screenshots/projects/projectpilot.webp", verification: "verified", aspect: "wide" },
   { id: "shot-nex3", organization: "Nex3 Consulting — migrated website", category: "project", src: shotNex3, source: "Headless capture of https://sidm13.github.io/Nex-3-consulting-/ (2026-11-30)", localPath: "src/assets/screenshots/projects/nex3-website.webp", verification: "verified", aspect: "wide" },
-  { id: "shot-chargeman", organization: "Chargeman Energy — website", category: "project", source: "Not captured: the live homepage features a personal photograph of a third party (photo policy).", localPath: null, verification: "missing", review: ["CR-26"] },
 
   { id: "fixloop", organization: "FixLoop — logo lockup", category: "project", src: fixloopLogo, source: "Cropped (unaltered) from the live FixLoop site header at 2× (sidm13.github.io/FixLoop, Nov 30 2026)", localPath: "src/assets/logos/projects/fixloop.webp", verification: "verified", aspect: "wide" },
   { id: "fixloop-mark", organization: "FixLoop — mark", category: "project", src: fixloopMark, source: "Cropped from the same header capture", localPath: "src/assets/logos/projects/fixloop-mark.webp", verification: "verified", aspect: "square" },
@@ -99,8 +94,6 @@ export const assetManifest: AssetManifestEntry[] = [
   { id: "shot-fixloop-webshow", organization: "FixLoop — website prototype slide", category: "project", src: shotFlWebShow, source: "Slide 5 image, ~/Desktop/FixLoop_Stanford_Final_Presentation_Nov30_2026.pptx", localPath: "src/assets/screenshots/projects/fixloop-website-showcase.webp", verification: "verified", aspect: "wide" },
   { id: "shot-fixloop-dashboard", organization: "FixLoop — analytics dashboard slide (simulated data)", category: "project", src: shotFlDash, source: "Slide 6 image, ~/Desktop/FixLoop_Stanford_Final_Presentation_Nov30_2026.pptx", localPath: "src/assets/screenshots/projects/fixloop-analytics-dashboard.webp", verification: "verified", aspect: "wide", notes: "Simulated data — labelled on slide and caption." },
   { id: "shot-fixloop-app", organization: "FixLoop — mobile app slide (sample data)", category: "project", src: shotFlApp, source: "Slide 7 image, ~/Desktop/FixLoop_Stanford_Final_Presentation_Nov30_2026.pptx", localPath: "src/assets/screenshots/projects/fixloop-mobile-app.webp", verification: "verified", aspect: "wide" },
-  { id: "shot-fixloop-launch", organization: "FixLoop — mobile prototype Expo launch page", category: "project", src: shotFlLaunch, source: "Headless capture of pasted-assets--sidm13.replit.app (Nov 30 2026)", localPath: "src/assets/screenshots/projects/fixloop-mobile-launch-page.webp", verification: "verified", aspect: "wide" },
-  { id: "shot-projectpilot-cc", organization: "Project Pilot — command center", category: "project", src: shotPPcc, source: "Headless capture of sidm13.github.io/Project-Pilot/command-center (Nov 30 2026)", localPath: "src/assets/screenshots/projects/projectpilot-command-center.webp", verification: "verified", aspect: "wide" },
   { id: "shot-techsoft", organization: "Techsoft — problem diagnosis slide (presented by Siddharth)", category: "project", src: shotTechsoft, source: "Slide 3 preview, Techsoft QANT 630 consulting-style deck (Codex work folder, Jun 2026)", localPath: "src/assets/screenshots/projects/techsoft-problem-diagnosis.webp", verification: "verified", aspect: "wide", notes: "Only slide 3 used — other slides carry teammates' names." },
 
   // ── Brand ───────────────────────────────────────────────────────

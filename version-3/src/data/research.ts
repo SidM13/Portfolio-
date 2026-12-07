@@ -8,7 +8,7 @@ import type { ResearchInterest } from "@/types/content";
  */
 export const researchStatement = [
   "My proposed research interests sit where artificial intelligence meets marketing strategy. I am interested in how generative AI, chatbots and AI agents change the way firms reach customers, how consumers decide when the conversation on the other side is an AI system, and what these shifts mean for organizational performance.",
-  "This direction grows out of applied work: AI-enabled marketing and sales at Nex3 Consulting, and seven co-authored industry articles on AI deployment costs, chatbot implementation and multi-agent workflows. One question I would like to explore is whether running AI locally, in the cloud, or in a hybrid arrangement affects consumer trust, brand consistency and marketing performance across markets such as Canada and the United States.",
+  "This direction grows out of applied work: AI-enabled marketing and sales at Nex3 Consulting, and eight co-authored industry articles on AI deployment costs, chatbot implementation and multi-agent workflows. One question I would like to explore is whether running AI locally, in the cloud, or in a hybrid arrangement affects consumer trust, brand consistency and marketing performance across markets such as Canada and the United States.",
 ];
 
 export const researchInterests: ResearchInterest[] = [

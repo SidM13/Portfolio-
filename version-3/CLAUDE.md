@@ -60,7 +60,7 @@ These rules are mandatory for every session, every agent and every contributor.
 - MBA: show "MBA Candidate", Jan 2026 to Mar 2027 (expected, pending university confirmation), until the degree is conferred.
 - Six Sigma is a skill or methodology only. Do not present it as a certification until the issuer, level and date are confirmed.
 - Do not show certification issue dates, expiry dates, credential IDs or verification links until they are verified.
-- The 7 Medium articles are labelled **co-authored industry articles / thought leadership, not peer-reviewed**. Keep titles, authors, dates and links exactly as they are.
+- The 8 Medium articles are labelled **co-authored industry articles / thought leadership, not peer-reviewed**. Keep titles, authors, dates and links exactly as they are.
 - Public contact channels: smanch06@nyit.edu, LinkedIn, GitHub, and Vancouver, BC. Never publish the phone number or residential address.
 - Employer names and logos may be shown. Confidential client names, internal data and proprietary documents may not. New client identities need approval.
 - Prototype figures (FixLoop dashboard and app screens, projections) are sample or projected data. Never present them as results.
@@ -69,7 +69,7 @@ These rules are mandatory for every session, every agent and every contributor.
 - **Unresolved conflicts stay visible to reviewers.** Every data item with an open `review: ["CR-xx"]` shows a dashed "verify: CR-xx" flag in `npm run dev` and `npm run build:review`. The flags are compiled out of the normal `npm run build`. Never delete a `review` ref until the item is resolved in CONTENT_REVIEW.md.
 - **MBA:** shown as "Jan 2026 – Present", MBA Candidate, not conferred. Do not show a completion date until it is confirmed (CR-01).
 - **Continuing education is non-degree.** It lives in its own section and every entry carries a type label. Show years only. Month dates and completion status are unverified.
-- **Publications:** the 7 titles, authors, dates and URLs are fixed exactly as given. Descriptions must come only from the title and Siddharth's research statement; do not write abstracts. Never add citation counts, reads, claps or impact metrics. "Medium" appears as a text label only, not the Medium logo.
+- **Publications:** the 8 titles, authors, dates and URLs are fixed exactly as given. Descriptions must come only from the title and Siddharth's research statement; do not write abstracts. Never add citation counts, reads, claps or impact metrics. "Medium" appears as a text label only, not the Medium logo.
 - **Research interests** are labelled *proposed*. Never call Siddharth a PhD student, a doctoral candidate or an established researcher, and never name the programs he has applied to.
 - **Certifications:** `aboutUrl` links to the issuer's public description page. Add `verifyUrl` only when Siddharth supplies his own credential link. Never invent credential IDs or dates.
 - **Skills:** every skill records its evidence in `src/data/skills.ts`. Do not use proficiency bars or percentages.

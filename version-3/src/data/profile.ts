@@ -25,7 +25,7 @@ export const profile = {
   /** Facts drawn verbatim from the resume / CV — no derived or inflated figures. */
   achievements: [
     { value: "500+", label: "Premium audits completed for 5+ clients at EXL Service" },
-    { value: "7", label: "Co-authored articles on AI and business (2026)" },
+    { value: "8", label: "Co-authored articles on AI and business (2026)" },
     { value: "3.8", label: "GPA in both the MBA and M.S. Project Management programs" },
     { value: "3", label: "Countries of study and work — Canada, USA, India" },
   ],

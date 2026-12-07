@@ -150,6 +150,15 @@ export interface ProjectLink {
   note?: string;
 }
 
+/** Video walkthrough. `src` is a YouTube/Vimeo/Google Drive URL (embedded) or a direct video file (.mp4/.webm). Never autoplays. */
+export interface ProjectVideo {
+  title: string;
+  description: string;
+  src: string;
+  /** Optional poster image for direct video files. */
+  poster?: string;
+}
+
 export interface ProjectItem {
   slug: string;
   name: string;
@@ -175,6 +184,8 @@ export interface ProjectItem {
   outcomes: string[];
   screenshots: Screenshot[];
   links: ProjectLink[];
+  /** Optional video walkthrough (rendered only when set). */
+  video?: ProjectVideo;
   /** Date the links were checked (ISO). */
   linksChecked?: string;
   /** Optional rich sections (FixLoop, Techsoft). */

@@ -24,7 +24,13 @@ export const continuing: ContinuingItem[] = [
       { title: "Rapid AI Prototyping", year: "2026", review: ["CR-30"] },
     ] },
   { id: "berkeley", orgId: "berkeley", institution: "University of California, Berkeley", type: "Summer program", period: "2019", location: "Berkeley, USA", context: "Taken during undergraduate studies.", review: ["CR-07"],
-    courses: [{ title: "Marketing" }, { title: "Leadership" }, { title: "Project Management" }] },
+    courses: [
+      { title: "Marketing", year: "2019" },
+      { title: "Leadership", year: "2019" },
+      { title: "Project Management", year: "2019" },
+    ] },
   { id: "sjsu", orgId: "sjsu", institution: "San Jose State University", type: "Non-degree program", period: "2020", location: "San Jose, USA", context: "Taken during undergraduate studies.", review: ["CR-06"],
-    courses: [{ title: "Operations & Supply Chain" }] },
+    courses: [
+      { title: "Operations & Supply Chain", year: "2020" },
+    ] },
 ];

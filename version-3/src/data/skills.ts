@@ -37,7 +37,7 @@ export const skillGroups: SkillGroup[] = [
     { name: "AI agents", evidence: "CV summary; Gallery AI repo; articles" },
     { name: "AI-enabled marketing", evidence: "R/CV — Nex3" },
     { name: "Workflow automation", evidence: "CV summary; V1 resume" },
-    { name: "AI prototyping", evidence: "Stanford course; FixLoop; Project Pilot" },
+    { name: "AI prototyping", evidence: "Stanford course; FixLoop" },
   ] },
   { title: "Marketing & Sales", icon: "megaphone", items: [
     { name: "Digital marketing", evidence: "R skills" },

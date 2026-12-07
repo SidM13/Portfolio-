@@ -29,7 +29,7 @@ A single-page site with hash-routed project detail pages:
 - **§03 Formal Education** and **§04 Continuing Education & Professional Development** (non-degree).
 - **§05 Innovation & Projects.** FixLoop is the flagship. The section has category filters and search, and each project has a detail page at `#/projects/<slug>` with a gallery and previous/next navigation.
 - **§06 Research Interests:** labelled as proposed.
-- **§07 Publications:** 7 co-authored Medium articles with search, topic filter, sorting and a copy-APA-citation button.
+- **§07 Publications:** 8 co-authored Medium articles with search, topic filter, sorting and a copy-APA-citation button.
 - **§08 Certifications** (CSM, CSPO, SAFe 6) and **§09 Skills.**
 - **§10 Contact.** Email links with topic-specific subjects. There is no form and no message is stored, so nothing simulates delivery.
 - Light and dark themes, responsive down to 360px, WCAG 2.2 AA-oriented. A custom `404.html` is included.
@@ -92,7 +92,7 @@ src/
     experience.ts    6 roles (reverse-chronological)
     education.ts     degrees + continuing education
     projects.ts      innovation projects + professional case studies (detail pages)
-    publications.ts  7 articles + APA citation builder
+    publications.ts  8 articles + APA citation builder
     certifications.ts, skills.ts, research.ts
     assetManifest.ts every logo / badge / screenshot with source + verification status
   components/      OrganizationLogo, Header, Footer, Reveal, ReviewFlag, DownloadButtons …
