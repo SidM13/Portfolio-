@@ -48,6 +48,7 @@ import shotFlThree from "@/assets/screenshots/projects/fixloop-three-prototypes.
 import shotFlWebShow from "@/assets/screenshots/projects/fixloop-website-showcase.webp";
 import shotFlDash from "@/assets/screenshots/projects/fixloop-analytics-dashboard.webp";
 import shotFlApp from "@/assets/screenshots/projects/fixloop-mobile-app.webp";
+import shotFlPoster from "@/assets/screenshots/projects/fixloop-video-poster.webp";
 import shotTechsoft from "@/assets/screenshots/projects/techsoft-problem-diagnosis.webp";
 // Brand
 import monogram from "@/assets/brand/sm-monogram.webp";
@@ -94,6 +95,8 @@ export const assetManifest: AssetManifestEntry[] = [
   { id: "shot-fixloop-webshow", organization: "FixLoop — website prototype slide", category: "project", src: shotFlWebShow, source: "Slide 5 image, ~/Desktop/FixLoop_Stanford_Final_Presentation_Nov30_2026.pptx", localPath: "src/assets/screenshots/projects/fixloop-website-showcase.webp", verification: "verified", aspect: "wide" },
   { id: "shot-fixloop-dashboard", organization: "FixLoop — analytics dashboard slide (simulated data)", category: "project", src: shotFlDash, source: "Slide 6 image, ~/Desktop/FixLoop_Stanford_Final_Presentation_Nov30_2026.pptx", localPath: "src/assets/screenshots/projects/fixloop-analytics-dashboard.webp", verification: "verified", aspect: "wide", notes: "Simulated data — labelled on slide and caption." },
   { id: "shot-fixloop-app", organization: "FixLoop — mobile app slide (sample data)", category: "project", src: shotFlApp, source: "Slide 7 image, ~/Desktop/FixLoop_Stanford_Final_Presentation_Nov30_2026.pptx", localPath: "src/assets/screenshots/projects/fixloop-mobile-app.webp", verification: "verified", aspect: "wide" },
+  { id: "shot-fixloop-video-poster", organization: "FixLoop — video walkthrough poster frame", category: "project", src: shotFlPoster, source: "First frame of FixLoop_Marketing_Video_v3_CalmMusic.mp4 (Siddharth, Stanford submission Dec 6 2026), WebP 1440×809", localPath: "src/assets/screenshots/projects/fixloop-video-poster.webp", verification: "verified", aspect: "wide" },
+  { id: "video-fixloop-walkthrough", organization: "FixLoop — platform video walkthrough", category: "project", source: "FixLoop_Marketing_Video_v3_CalmMusic.mp4 supplied by Siddharth (2026-12-07); H.264/AAC 1920×1080, 2:02, 23.2 MB, unaltered", localPath: "public/videos/fixloop-walkthrough.mp4", verification: "verified", aspect: "wide" },
   { id: "shot-techsoft", organization: "Techsoft — problem diagnosis slide (presented by Siddharth)", category: "project", src: shotTechsoft, source: "Slide 3 preview, Techsoft QANT 630 consulting-style deck (Codex work folder, Jun 2026)", localPath: "src/assets/screenshots/projects/techsoft-problem-diagnosis.webp", verification: "verified", aspect: "wide", notes: "Only slide 3 used — other slides carry teammates' names." },
 
   // ── Brand ───────────────────────────────────────────────────────
