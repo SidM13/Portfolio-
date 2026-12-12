@@ -96,11 +96,13 @@ export interface PublicationItem {
   title: string;
   /** Sentence-case title as used in the APA reference list. */
   apaTitle: string;
-  /** APA same-author-same-year suffix (2026a … 2026g). */
+  /** APA same-author-same-year suffix (2026a … 2026i). */
   apaSuffix: string;
   authors: string;
   date: string; // ISO yyyy-mm-dd
-  venue: "Medium";
+  venue: "Medium" | "Nex3 Studio";
+  /** Format label shown on the card. Defaults to "Co-authored industry article". */
+  format?: string;
   url: string;
   category: string;
   description: string;

@@ -1,7 +1,7 @@
 import type { PublicationItem } from "@/types/content";
 
 /**
- * Co-authored industry articles / thought leadership on Medium (NOT peer-reviewed).
+ * Co-authored industry articles / thought leadership on Medium and NEX3 Studio (NOT peer-reviewed).
  * Titles & dates: Phase 3 brief (S), matching the Academic CV. Sentence-case titles
  * and 2026a–h suffixes: Medium_Articles_APA7_References.pdf.
  * Descriptions: derived only from each title and the scope stated in Siddharth's
@@ -11,6 +11,9 @@ import type { PublicationItem } from "@/types/content";
 const AUTHORS = "Purmehdi, M., & Manchanda, S.";
 
 export const publications: PublicationItem[] = [
+  // p9: interactive article on NEX3 Studio; title and date verified on the live page (2026-12-12); description and contribution supplied by Siddharth (2026-12-12).
+  { id: "p9", apaSuffix: "i", title: "Synthetic Colleagues: What Changes When AI Is a Collaborator", apaTitle: "Synthetic colleagues: What changes when AI is a collaborator", authors: AUTHORS, date: "2026-12-06", venue: "Nex3 Studio", format: "Interactive article", url: "https://nex3.xyz/blog/synthetic-colleagues", category: "AI adoption & strategy",
+    description: "An interactive guide to AI adoption for small businesses, created with Mostafa Purmehdi, CEO of Nex3. I built the calculator that lets readers estimate how many hours they could save each month based on how long a task takes, how often they do it, and how much time they expect AI to save." },
   // p8: date verified from the author's Medium RSS feed (pubDate Wed, 02 Dec 2026 20:02 GMT); byline "Mostafa Purmehdi and Siddharth Manchanda, Nex3 Inc."; description supplied by Siddharth (2026-12-07).
   { id: "p8", apaSuffix: "h", title: "Our AI Agent Wrote Its Own Cold Emails", apaTitle: "Our AI agent wrote its own cold emails", authors: AUTHORS, date: "2026-12-02", venue: "Medium", url: "https://medium.com/@Purmehdi/our-ai-agent-wrote-its-own-cold-emails-d03f88e09cd8", category: "AI agents & workflows",
     description: "An exploration of how AI agents can automate and personalize cold email outreach, highlighting practical applications of artificial intelligence in sales and marketing automation." },

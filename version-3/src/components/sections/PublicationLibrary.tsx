@@ -48,15 +48,15 @@ function PublicationCard({ p, onCopied }: { p: PublicationItem; onCopied: (msg: 
       <p className="mt-2 text-sm text-ink-soft">{p.authors}</p>
       <p className="mt-3 flex-1 leading-relaxed text-muted">{p.description}</p>
       <p className="mt-4 flex flex-wrap items-center gap-2 text-xs text-muted">
-        <span className="font-display text-base italic text-ink">Medium</span>
+        <span className="font-display text-base italic text-ink">{p.venue}</span>
         <span aria-hidden>·</span>
-        <span>Co-authored industry article</span>
+        <span>{p.format ?? "Co-authored industry article"}</span>
         <ReviewFlag refs={p.review} />
       </p>
       <div className="mt-5 flex flex-wrap gap-3 border-t border-line pt-5">
         <a href={p.url} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-2 text-sm font-medium text-paper transition-transform hover:-translate-y-0.5">
           Read Article <ArrowUpRight className="h-4 w-4" aria-hidden />
-          <span className="sr-only">: “{p.title}” on Medium (opens in a new tab)</span>
+          <span className="sr-only">: “{p.title}” on {p.venue} (opens in a new tab)</span>
         </a>
         <button type="button" onClick={copy} className="inline-flex items-center gap-1.5 rounded-full border border-line-strong px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-gold">
           {copied ? <Check className="h-4 w-4 text-teal" aria-hidden /> : <Copy className="h-4 w-4" aria-hidden />}
@@ -68,7 +68,7 @@ function PublicationCard({ p, onCopied }: { p: PublicationItem; onCopied: (msg: 
   );
 }
 
-/** Searchable, filterable, sortable library of co-authored Medium articles. */
+/** Searchable, filterable, sortable library of co-authored articles (Medium and NEX3 Studio). */
 export function PublicationLibrary() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("All");
@@ -86,7 +86,7 @@ export function PublicationLibrary() {
   return (
     <SectionShell id="publications" labelledBy="publications-title">
       <SectionHeader index="07" eyebrow="Publications & Thought Leadership" id="publications-title" title={<>Writing on <em className="text-gold-ink">practical AI.</em></>}>
-        Eight co-authored industry articles and thought-leadership pieces, written with Prof. Mostafa Purmehdi (NYIT) and published on Medium in 2026.{" "}
+        Co-authored industry articles and thought-leadership pieces written with Prof. Mostafa Purmehdi (NYIT) in 2026: eight published on Medium, plus an interactive article on NEX3 Studio.{" "}
         <strong className="font-medium text-ink">These are not peer-reviewed academic journal papers.</strong>
       </SectionHeader>
 
