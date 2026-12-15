@@ -1,0 +1,38 @@
+{
+ "stanford": {
+  "title": "Stanford University Main Quad May 2011 001.jpg",
+  "artist": "King of Hearts",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Stanford_University_Main_Quad_May_2011_001.jpg"
+ },
+ "sjsu": {
+  "title": "San Jos\u00e9 State University - DSC03937.JPG",
+  "artist": "Daderot",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:San_Jos%C3%A9_State_University_-_DSC03937.JPG"
+ },
+ "berkeley": {
+  "title": "UCBerkeleyCampus.jpg",
+  "artist": "brainchildvn on Flickr",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:UCBerkeleyCampus.jpg"
+ },
+ "northcap": {
+  "title": "The NorthCap University Building.jpg",
+  "artist": "Gauravk.sfo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_NorthCap_University_Building.jpg"
+ },
+ "northeastern": {
+  "title": "Northeastern University.jpg",
+  "artist": "Edward Orde",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Northeastern_University.jpg"
+ },
+ "nyit": {
+  "title": "New York Institute of Technology (NYIT) (51395921893).jpg",
+  "artist": "ajay_suresh",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_Institute_of_Technology_(NYIT)_(51395921893).jpg"
+ }
+}
