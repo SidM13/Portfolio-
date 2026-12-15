@@ -267,9 +267,24 @@ export const projects: ProjectItem[] = [
     summary: "Sidereal Advisory is Siddharth’s own strategy advisory brand (“Strategy That Moves Business Forward”). He built its website with Lovable: Home, About, Services, Capabilities, Insights and Contact pages, in English, French and Hindi.",
     problem: "A new advisory practice needed a credible web presence that explains its three practice areas (Financial Consulting, Project & Operations, and Strategy & AI) and invites visitors to book a strategy call.",
     solution: "A multi-page website built with Lovable: a founder profile, practice-area pages, a capabilities and tech-stack page, thought-leadership articles and a contact page with a booking link, available in English, French and Hindi.",
-    objectives: [],
+    // Goals: as stated on the live site. Contribution: features visible on the live site (checked 2026-12-14).
+    // Not reproduced: the site's client testimonials and figures, and its skill percentages (§4, §7c).
+    objectives: [
+      "Help organizations solve complex challenges with AI, strategy and execution.",
+      "Close the gap between strategy and execution, so every engagement is benefit-driven and outcome-measured.",
+      "Offer engagements from a 30-day diagnostic to a multi-quarter transformation, scoped as fixed-fee, sprint or retainer work.",
+      "Work across North American, European and Asian business contexts from a base in Vancouver, BC.",
+    ],
     methodology: [],
-    contribution: ["Siddharth’s own project (confirmed 2026-12-14): he founded the Sidereal Advisory brand and built its website with Lovable."],
+    contribution: [
+      "Founded the Sidereal Advisory brand (confirmed by Siddharth, 2026-12-14) and built its website with Lovable.",
+      "Built a multi-page site (Home, About, Services, Capabilities, Insights and Contact) with English, French and Hindi versions.",
+      "Wrote a founder profile presenting his education across India, the USA and Canada.",
+      "Structured three practice areas (Financial Consulting, Project & Operations, and Strategy & AI), each with its own list of services.",
+      "Designed a value-added matrix that maps each client challenge to a solution, the value added and the expected outcome.",
+      "Built a capabilities page listing the tech stack (Excel, Tableau, Power BI, Jira, SQL, Python, Confluence and an AI toolchain) and eight working principles.",
+      "Added a contact page with an enquiry form, a LinkedIn link and a booking link for a 30-minute strategy call.",
+    ],
     tools: ["Lovable"],
     outcomes: [],
     screenshots: [
