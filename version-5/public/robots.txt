@@ -1,0 +1,9 @@
+# Portfolio V3 — https://sidm13.github.io/Portfolio-V3/
+# Note: crawlers only read robots.txt at the domain root (sidm13.github.io/robots.txt),
+# which belongs to the Version 1 repository and is intentionally not modified.
+# This file documents intent and points to the sitemap; submit the sitemap in
+# Google Search Console for it to be discovered.
+User-agent: *
+Allow: /
+
+Sitemap: https://sidm13.github.io/Portfolio-V3/sitemap.xml
