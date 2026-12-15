@@ -2,6 +2,9 @@
 
 The Version 5 portfolio is stored in [`version-5/`](version-5/).
 
+- **Live (GitHub Pages):** <https://sidm13.github.io/version5/>
+- **Deployment repository:** <https://github.com/SidM13/version5>
+
 Version 5 builds on Version 3 (<https://github.com/SidM13/Portfolio-V3>) and adds imagery throughout:
 
 - campus photos on the Formal Education cards and the Continuing Education panels (Stanford, UC Berkeley, San José State);
@@ -19,7 +22,7 @@ This branch is intentionally **not** the GitHub Pages production source for this
 ```bash
 cd version-5
 npm install
-npm run dev    # http://localhost:5173/Portfolio-V3/
+npm run dev    # http://localhost:5173/Portfolio-V3/ (the deployment repo builds for /version5/)
 ```
 
 ## Verification
@@ -27,3 +30,5 @@ npm run dev    # http://localhost:5173/Portfolio-V3/
 ```bash
 npm run check
 ```
+
+Changes pushed to `main` of `SidM13/version5` redeploy the live Version 5 site automatically.
