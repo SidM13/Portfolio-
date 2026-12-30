@@ -28,6 +28,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      # Resumes link to /Portfolio-/, so it forwards to https://sidm13.github.io/.
+      # The original page stays available at /Portfolio-/original.html.
+      - name: Forward the homepage to the new portfolio
+        run: |
+          mv dist/client/index.html dist/client/original.html
+          cp redirect/index.html dist/client/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
